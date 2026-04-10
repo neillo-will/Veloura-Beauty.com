@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Veloura Beauty — À propos</title>
+  <meta name="description" content="Découvrez l'histoire et les valeurs de Veloura Beauty. Notre mission : révéler la beauté naturelle de chaque femme.">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<!-- ═══ HEADER ═══ -->
+<header id="header">
+  <a href="index.html" class="logo">Veloura <span>Beauty</span></a>
+  <nav>
+    <a href="index.html">Accueil</a>
+    <a href="produits.html">Produits</a>
+    <a href="apropos.html" class="active">À propos</a>
+    <a href="contact.html">Contact</a>
+    <a href="panier.html" class="cart-link">
+      <i class="fa-solid fa-bag-shopping"></i>
+      Panier
+      <span class="cart-badge" id="cart-count">0</span>
+    </a>
+  </nav>
+  <div class="hamburger" onclick="openMenu()">
+    <span></span><span></span><span></span>
+  </div>
+</header>
+
+<div class="menu-overlay" id="overlay" onclick="closeMenu()"></div>
+<div class="menu" id="menu">
+  <button class="menu-close" onclick="closeMenu()"><i class="fa-solid fa-xmark"></i></button>
+  <div class="menu-logo">Veloura Beauty</div>
+  <a href="index.html"><i class="fa-solid fa-house"></i> Accueil</a>
+  <a href="produits.html"><i class="fa-solid fa-sparkles"></i> Produits</a>
+  <a href="apropos.html"><i class="fa-solid fa-leaf"></i> À propos</a>
+  <a href="contact.html"><i class="fa-solid fa-envelope"></i> Contact</a>
+  <a href="panier.html"><i class="fa-solid fa-bag-shopping"></i> Panier</a>
+</div>
+
+<!-- ═══ À PROPOS ═══ -->
+<div class="about-page">
+
+  <!-- Hero -->
+  <div class="about-hero fade-in">
+    <div class="about-hero-text">
+      <p style="font-size:0.72rem;letter-spacing:0.35em;text-transform:uppercase;color:var(--gold);margin-bottom:16px;">
+        <i class="fa-solid fa-leaf"></i> Notre histoire
+      </p>
+      <h1>L'art de la<br><em>beauté naturelle</em></h1>
+      <div class="about-divider"></div>
+      <p>Veloura Beauty est née d'une conviction profonde : chaque femme mérite des soins d'exception, sans compromis sur la qualité ni sur le prix. Nous sélectionnons avec soin chaque formule pour vous offrir des produits efficaces, luxueux et accessibles.</p>
+      <p style="margin-top:16px;">Notre mission est simple : révéler la beauté qui est en vous, à travers des soins que vous pouvez confier à votre peau avec confiance.</p>
+      <div style="margin-top:32px;display:flex;gap:16px;flex-wrap:wrap;">
+        <a href="produits.html" class="btn btn-dark">
+          <i class="fa-solid fa-sparkles"></i> Nos produits
+        </a>
+        <a href="contact.html" class="btn">
+          Nous écrire <i class="fa-solid fa-arrow-right"></i>
+        </a>
+      </div>
+    </div>
+    <div class="about-hero-visual">
+      <div class="about-hero-visual-inner">
+        <i class="fa-solid fa-flask-vial about-icon-large"></i>
+        <p class="about-tagline">« La beauté est une science, le soin est un art »</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Stats -->
+  <div class="about-stats fade-in">
+    <div class="stat-item">
+      <span class="stat-number">500+</span>
+      <span class="stat-label">Clientes satisfaites</span>
+    </div>
+    <div class="stat-item">
+      <span class="stat-number">4</span>
+      <span class="stat-label">Produits d'exception</span>
+    </div>
+    <div class="stat-item">
+      <span class="stat-number">98%</span>
+      <span class="stat-label">Satisfaction client</span>
+    </div>
+    <div class="stat-item">
+      <span class="stat-number">24h</span>
+      <span class="stat-label">Délai de réponse</span>
+    </div>
+  </div>
+
+  <!-- Valeurs -->
+  <div class="section-heading fade-in">
+    <span class="eyebrow">Ce qui nous guide</span>
+    <h2>Nos valeurs</h2>
+    <div class="line"></div>
+  </div>
+
+  <div class="about-values">
+    <div class="value-card fade-in">
+      <div class="icon"><i class="fa-solid fa-flask-vial"></i></div>
+      <h3>Qualité Premium</h3>
+      <p>Chaque produit est rigoureusement sélectionné pour son efficacité cliniquement prouvée et ses ingrédients actifs de haute qualité.</p>
+    </div>
+    <div class="value-card fade-in">
+      <div class="icon"><i class="fa-solid fa-leaf"></i></div>
+      <h3>Soins Efficaces</h3>
+      <p>Des formules anti-âge puissantes, adaptées à tous les types de peau, pour des résultats visibles et durables dès les premières semaines.</p>
+    </div>
+    <div class="value-card fade-in">
+      <div class="icon"><i class="fa-solid fa-heart"></i></div>
+      <h3>Confiance & Service</h3>
+      <p>Votre satisfaction est notre priorité absolue. Notre équipe est disponible pour vous accompagner à chaque étape de votre routine beauté.</p>
+    </div>
+    <div class="value-card fade-in">
+      <div class="icon"><i class="fa-solid fa-shield-halved"></i></div>
+      <h3>Transparence Totale</h3>
+      <p>Nous croyons en une beauté honnête : compositions claires, promesses vérifiables, et produits que nous utilisons nous-mêmes.</p>
+    </div>
+  </div>
+
+  <!-- Engagements -->
+  <div class="about-engagements fade-in">
+    <div class="section-heading">
+      <span class="eyebrow">Notre promesse</span>
+      <h2>Nos engagements</h2>
+      <div class="line"></div>
+    </div>
+    <div class="engagement-list">
+      <div class="engagement-item">
+        <i class="fa-solid fa-vial-circle-check"></i>
+        <div>
+          <h4>Formules testées dermatologiquement</h4>
+          <p>Tous nos produits sont testés et approuvés par des dermatologues avant d'être proposés à la vente.</p>
+        </div>
+      </div>
+      <div class="engagement-item">
+        <i class="fa-solid fa-ban"></i>
+        <div>
+          <h4>Sans parabènes, sans danger</h4>
+          <p>Nous bannissons les composants controversés : parabènes, sulfates, parfums synthétiques agressifs.</p>
+        </div>
+      </div>
+      <div class="engagement-item">
+        <i class="fa-solid fa-truck-fast"></i>
+        <div>
+          <h4>Livraison rapide & sécurisée</h4>
+          <p>Vos commandes sont expédiées avec soin en emballage protecteur, partout dans le monde.</p>
+        </div>
+      </div>
+      <div class="engagement-item">
+        <i class="fa-solid fa-headset"></i>
+        <div>
+          <h4>Support beauté personnalisé</h4>
+          <p>Notre équipe vous conseille par WhatsApp pour créer votre routine beauté sur mesure.</p>
+        </div>
+      </div>
+      <div class="engagement-item">
+        <i class="fa-solid fa-rotate-left"></i>
+        <div>
+          <h4>Satisfaction garantie</h4>
+          <p>Si un produit ne vous convient pas, nous trouvons ensemble une solution. Votre satisfaction avant tout.</p>
+        </div>
+      </div>
+      <div class="engagement-item">
+        <i class="fa-solid fa-lock"></i>
+        <div>
+          <h4>Paiement 100% sécurisé</h4>
+          <p>Vos transactions sont protégées par PayPal. Nous ne stockons aucune donnée bancaire.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- CTA -->
+  <div style="text-align:center;padding:60px 0 20px;" class="fade-in">
+    <p style="font-size:0.72rem;letter-spacing:0.3em;text-transform:uppercase;color:var(--gold);margin-bottom:16px;">
+      <i class="fa-solid fa-gem"></i> Prête à commencer ?
+    </p>
+    <h2 style="font-family:'Cormorant Garamond',serif;font-size:clamp(1.8rem,4vw,2.8rem);font-weight:300;color:var(--brun);margin-bottom:28px;">
+      Révélez votre éclat naturel
+    </h2>
+    <a href="produits.html" class="btn btn-solid">
+      <i class="fa-solid fa-sparkles"></i>
+      Découvrir la collection
+    </a>
+  </div>
+
+</div>
+
+<!-- ═══ FOOTER ═══ -->
+<footer>
+  <div class="footer-top">
+    <div class="footer-container">
+      <div class="footer-brand">
+        <a href="index.html" class="footer-logo">Veloura <span>Beauty</span></a>
+        <p>Boutique spécialisée dans les soins de beauté et anti-âge de haute qualité. Notre mission : révéler la beauté naturelle de chaque femme.</p>
+        <div class="footer-social">
+          <a href="#" title="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" title="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" title="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+          <a href="https://wa.me/2290143216014" title="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+        </div>
+      </div>
+      <div class="footer-box">
+        <h4>Navigation</h4>
+        <a href="index.html"><i class="fa-solid fa-chevron-right"></i> Accueil</a>
+        <a href="produits.html"><i class="fa-solid fa-chevron-right"></i> Nos produits</a>
+        <a href="apropos.html"><i class="fa-solid fa-chevron-right"></i> À propos</a>
+        <a href="contact.html"><i class="fa-solid fa-chevron-right"></i> Contact</a>
+        <a href="panier.html"><i class="fa-solid fa-chevron-right"></i> Mon panier</a>
+      </div>
+      <div class="footer-box">
+        <h4>Nos valeurs</h4>
+        <a href="apropos.html"><i class="fa-solid fa-chevron-right"></i> Qualité premium</a>
+        <a href="apropos.html"><i class="fa-solid fa-chevron-right"></i> Sans parabènes</a>
+        <a href="apropos.html"><i class="fa-solid fa-chevron-right"></i> Testé dermatologiquement</a>
+        <a href="contact.html"><i class="fa-solid fa-chevron-right"></i> Support WhatsApp</a>
+      </div>
+      <div class="footer-box">
+        <h4>Contact</h4>
+        <div class="footer-contact-item">
+          <i class="fa-brands fa-whatsapp"></i>
+          <a href="https://wa.me/2290143216014">+229 01 43 21 60 14</a>
+        </div>
+        <div class="footer-contact-item">
+          <i class="fa-solid fa-clock"></i>
+          <span>Lun–Sam, 8h–20h</span>
+        </div>
+        <div class="footer-contact-item">
+          <i class="fa-solid fa-globe"></i>
+          <span>Livraison internationale</span>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom-inner">
+    <p class="footer-copyright">© 2026 Veloura Beauty — Tous droits réservés</p>
+    <div class="footer-legal">
+      <a href="#">Politique de confidentialité</a>
+      <a href="#">CGV</a>
+      <a href="#">Mentions légales</a>
+    </div>
+    <div class="footer-badge">
+      <i class="fa-solid fa-shield-halved"></i> Paiement 100% sécurisé
+    </div>
+  </div>
+</footer>
+
+<a class="whatsapp" href="https://wa.me/2290143216014" target="_blank" rel="noopener">
+  <i class="fa-brands fa-whatsapp"></i>
+</a>
+
+<script src="script.js"></script>
+<script>
+  const header = document.getElementById('header');
+  window.addEventListener('scroll', () => {
+    header.classList.toggle('scrolled', window.scrollY > 20);
+  });
+  function openMenu() {
+    document.getElementById('menu').classList.add('open');
+    document.getElementById('overlay').classList.add('visible');
+    document.body.style.overflow = 'hidden';
+  }
+  function closeMenu() {
+    document.getElementById('menu').classList.remove('open');
+    document.getElementById('overlay').classList.remove('visible');
+    document.body.style.overflow = '';
+  }
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach((e, i) => {
+      if (e.isIntersecting) setTimeout(() => e.target.classList.add('visible'), i * 100);
+    });
+  }, { threshold: 0.1 });
+  document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+  function updateCartCount() {
+    const p = JSON.parse(localStorage.getItem('panier') || '[]');
+    document.getElementById('cart-count').textContent = p.length;
+  }
+  updateCartCount();
+</script>
+</body>
+</html>
